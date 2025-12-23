@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import bg from "../assets/react.svg";
+import bg from "../assets/mafia.webp";
 import axios from "axios";
 
 const Todo = () => {
